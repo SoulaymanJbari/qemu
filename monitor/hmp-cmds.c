@@ -468,7 +468,7 @@ void hmp_ramulator_dump_stats(Monitor *mon, const QDict *qdict)
             monitor_printf(mon, "  [%d] Insn_local: %lu | Type: %s | Size: %d | Addr: 0x%lx\n",
                            count,
                            inspect_rec->insn_count,
-                           inspect_rec->store ? "STORE" : "LOAD",
+                           inspect_rec->op == RAMULATOR_OP_DC_ZVA ? "DC_ZVA" : (inspect_rec->op == RAMULATOR_OP_STORE ? "STORE" : "LOAD"),
                            inspect_rec->access_size,
                            inspect_rec->address);
             

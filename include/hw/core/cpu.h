@@ -91,7 +91,7 @@ typedef struct LogRecord {
     uint64_t address;
     uint32_t ttbr0_pfn;
     char cpu;
-    char store;
+    char op;
     char access_size;
     char padding[1];
 } LogRecord;
